@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Место для фотографии</title>
+  <desc id="desc">Нейтральная иллюстрация горного пейзажа для замены своей фотографией</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9ba99a"/><stop offset="1" stop-color="#ded4bc"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="890" cy="195" r="68" fill="#e9d8ae" opacity=".8"/>
+  <path d="M0 590 255 265l210 265 190-310 360 370 185-200v410H0Z" fill="#526756"/>
+  <path d="m155 392 100-127 82 104-64-30-45 38-37-22zm380 25 120-197 170 276-122-80-75 34-52-43z" fill="#e7e1d3" opacity=".85"/>
+  <path d="m0 660 300-135 205 100 252-125 443 160v140H0Z" fill="#2d4235"/>
+  <text x="56" y="744" fill="#f2eadc" font-family="sans-serif" font-size="24" letter-spacing="6">ВАША ФОТОГРАФИЯ</text>
+</svg>

@@ -2,6 +2,11 @@
   const entries = Array.isArray(window.WILD_MOMENTS) ? window.WILD_MOMENTS : [];
   const locale = window.WildMomentsLocale || { get: () => "ru", text: (key, fallback) => fallback, entry: (item) => item, apply: () => {} };
   locale.apply();
+  document.querySelectorAll('a[href^="index.html"]').forEach((link) => {
+    const target = new URL(link.getAttribute("href"), location.href);
+    target.searchParams.set("lang", locale.get());
+    link.href = target.pathname.split("/").pop() + target.search + target.hash;
+  });
   const id = new URLSearchParams(window.location.search).get("entry");
   const rawEntry = entries.find((item) => item.id === id);
   const entry = rawEntry ? locale.entry(rawEntry) : null;

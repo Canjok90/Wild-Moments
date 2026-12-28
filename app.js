@@ -16,10 +16,10 @@
         <span class="demo-tag">${escapeHtml(locale.text("demoTag", "ДЕМО"))}</span>
       </a>
       <div class="entry-meta"><span>${escapeHtml(entry.label)}</span><span>${escapeHtml(entry.date)}</span></div>
-      <h3><a href="story.html?entry=${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></h3>
+      <h3><a href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}">${escapeHtml(entry.title)}</a></h3>
       <p class="entry-location">⌖ ${escapeHtml(entry.location)}</p>
       <p class="entry-excerpt">${escapeHtml(entry.excerpt)}</p>
-      <a class="entry-more" href="story.html?entry=${encodeURIComponent(entry.id)}">${escapeHtml(locale.text("readEntry", "Читать запись"))} <span aria-hidden="true">↗</span></a>
+      <a class="entry-more" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}">${escapeHtml(locale.text("readEntry", "Читать запись"))} <span aria-hidden="true">↗</span></a>
     </article>`; };
 
   function renderCollection(name, filter = "all") {
@@ -28,7 +28,7 @@
     const matching = entries.filter((entry) => entry.collections.includes(name) && (filter === "all" || entry.category === filter));
     target.innerHTML = matching.length
       ? matching.map((entry) => cardMarkup(entry, name === "moments" ? "moment-card" : "")).join("")
-      : '<p class="empty-state">${escapeHtml(locale.text("emptyState", "Пока нет записей в этой категории."))}</p>';
+      : `<p class="empty-state">${escapeHtml(locale.text("emptyState", "Пока нет записей в этой категории."))}</p>`;
   }
 
   document.querySelectorAll("[data-entry-list]").forEach((list) => renderCollection(list.dataset.entryList));

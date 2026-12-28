@@ -36,7 +36,13 @@
       : `<p class="empty-state">${escapeHtml(locale.text("emptyState", "Пока нет записей в этой категории."))}</p>`;
   }
 
+  let activeFilter = "all";
   document.querySelectorAll("[data-entry-list]").forEach((list) => renderCollection(list.dataset.entryList));
+  window.addEventListener("wildmoments:localechange", () => {
+    document.querySelectorAll("[data-entry-list]").forEach((list) => {
+      renderCollection(list.dataset.entryList, list.dataset.entryList === "journal" ? activeFilter : "all");
+    });
+  });
 
   document.querySelectorAll(".filter-button").forEach((button) => {
     button.addEventListener("click", () => {
@@ -45,7 +51,8 @@
         item.classList.toggle("is-active", active);
         item.setAttribute("aria-pressed", String(active));
       });
-      renderCollection("journal", button.dataset.filter);
+      activeFilter = button.dataset.filter;
+      renderCollection("journal", activeFilter);
     });
   });
 

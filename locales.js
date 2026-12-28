@@ -53,7 +53,35 @@
   };
   const supported = Object.keys(ui);
   const params = new URLSearchParams(location.search);
-  let current = supported.includes(params.get("lang")) ? params.get("lang") : "ru";
+  const languageParam = params.get("lang");
+  const storageKey = "wildmoments-language";
+
+  const detectBrowserLanguage = () => {
+    const preferences = Array.isArray(navigator.languages) && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || ""];
+
+    for (const preference of preferences) {
+      const language = preference.toLowerCase().split("-")[0];
+      if (supported.includes(language)) return language;
+    }
+    return "en";
+  };
+
+  const getInitialLanguage = () => {
+    if (supported.includes(languageParam)) return languageParam;
+
+    try {
+      const saved = localStorage.getItem(storageKey);
+      if (supported.includes(saved)) return saved;
+    } catch (error) {
+      // Continue with browser detection if storage is unavailable.
+    }
+
+    return detectBrowserLanguage();
+  };
+
+  let current = getInitialLanguage();
   const text = (key, fallback) => ui[current][key] || fallback;
   const entry = (item) => ({...item, ...(item.translations?.[current] || {})});
   const apply = () => {
@@ -71,6 +99,11 @@
         const selected = selector.value;
         if (!supported.includes(selected)) return;
         current = selected;
+        try {
+          localStorage.setItem(storageKey, current);
+        } catch (error) {
+          // The language switch still works for this visit if storage is unavailable.
+        }
         apply();
         window.dispatchEvent(new Event("wildmoments:localechange"));
         try {

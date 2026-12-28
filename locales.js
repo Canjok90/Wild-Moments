@@ -8,7 +8,7 @@
       placesEyebrow:"Точки на личной карте", placesTitle:"Места", placesAside:"Не путеводитель.<br />Только места с историей.", momentsEyebrow:"Маленькое тоже важно", momentsTitle:"Моменты", momentsText:"Пара секунд, случайный свет,<br />деталь, которую иначе забудешь.",
       aboutEyebrow:"Несколько слов", aboutTitle:"Привет.<br />Это <em>моё место</em><br />в интернете.", aboutText:"Демонстрационный текст. Здесь можно коротко рассказать о себе, о том, почему вы фотографируете и что любите замечать в дороге. Замените этот абзац своими словами.", contact:"Ваш контакт", privacy:"Публичная страница: после публикации фотографии и текст будут видны всем.",
       footerLine:"Собрано из моментов.", backToJournal:"← К журналу", readEntry:"Читать запись", emptyState:"Пока нет записей в этой категории.", demoTag:"ДЕМО", demoTemplate:"ДЕМО-ШАБЛОН", demoPhotoCaption:"Демонстрационная фотография — замените своей.",
-      notFoundTitle:"Запись не найдена — Wild Moments", notFoundLabel:"Страница не найдена", notFoundBody:"Возможно, ссылка устарела или запись была удалена."
+      skipLink:"Перейти к содержимому", menuOpen:"Открыть меню", navAria:"Основная навигация", personalNotes:"ЛИЧНЫЕ ЗАМЕТКИ", archiveCaption:"АРХИВ МОМЕНТОВ · 01", introSignature:"— ЛИЧНЫЙ ЖУРНАЛ", filterAria:"Фильтр записей журнала", adventureListAria:"Истории о приключениях", lightboxAria:"Просмотр фотографии", closePhoto:"Закрыть фотографию", prevPhoto:"Предыдущая фотография", nextPhoto:"Следующая фотография", backTop:"Наверх", personalJournal:"Личный журнал",notFoundTitle:"Запись не найдена — Wild Moments", notFoundLabel:"Страница не найдена", notFoundBody:"Возможно, ссылка устарела или запись была удалена."
     },
     et: {
       languageLabel:"Keel", navJournal:"Päevik", navAdventures:"Seiklused", navPlaces:"Paigad", navMoments:"Hetked", navAbout:"Minust", archive:"Isiklik arhiiv",
@@ -18,7 +18,7 @@
       placesEyebrow:"Punktid isiklikul kaardil", placesTitle:"Paigad", placesAside:"Mitte reisijuht.<br />Ainult paigad, millel on lugu.", momentsEyebrow:"Ka väikesed hetked loevad", momentsTitle:"Hetked", momentsText:"Mõni sekund, juhuslik valgus,<br />detail, mis muidu ununeks.",
       aboutEyebrow:"Mõni sõna", aboutTitle:"Tere.<br />See on <em>minu koht</em><br />internetis.", aboutText:"Näidistekst. Siin saad lühidalt rääkida endast, sellest, miks pildistad ja mida sulle meeldib teel märgata. Asenda see lõik enda sõnadega.", contact:"Kontakt", privacy:"Avalik leht: pärast avaldamist on fotod ja tekst kõigile nähtavad.",
       footerLine:"Kokku kogutud hetkedest.", backToJournal:"← Päevikusse", readEntry:"Loe sissekannet", emptyState:"Selles kategoorias pole veel sissekandeid.", demoTag:"NÄIDIS", demoTemplate:"NÄIDIS", demoPhotoCaption:"Näidisfoto — asenda see enda fotoga.",
-      notFoundTitle:"Sissekannet ei leitud — Wild Moments", notFoundLabel:"Lehte ei leitud", notFoundBody:"Link võib olla aegunud või sissekanne on eemaldatud."
+      skipLink:"Liigu sisu juurde", menuOpen:"Ava menüü", navAria:"Peamine navigeerimine", personalNotes:"ISIKLIKUD MÄRKMED", archiveCaption:"HETKEDE ARHIIV · 01", introSignature:"— ISIKLIK PÄEVIK", filterAria:"Päeviku sissekannete filter", adventureListAria:"Seikluslood", lightboxAria:"Foto vaatamine", closePhoto:"Sulge foto", prevPhoto:"Eelmine foto", nextPhoto:"Järgmine foto", backTop:"Üles", personalJournal:"Isiklik päevik",notFoundTitle:"Sissekannet ei leitud — Wild Moments", notFoundLabel:"Lehte ei leitud", notFoundBody:"Link võib olla aegunud või sissekanne on eemaldatud."
     },
     en: {
       languageLabel:"Language", navJournal:"Journal", navAdventures:"Adventures", navPlaces:"Places", navMoments:"Moments", navAbout:"About", archive:"Personal archive",
@@ -28,7 +28,7 @@
       placesEyebrow:"Points on a personal map", placesTitle:"Places", placesAside:"Not a guidebook.<br />Just places with a story.", momentsEyebrow:"Small things matter too", momentsTitle:"Moments", momentsText:"A few seconds, a passing light,<br />a detail you might otherwise forget.",
       aboutEyebrow:"A few words", aboutTitle:"Hello.<br />This is <em>my place</em><br />on the internet.", aboutText:"Demo text. This is where you can briefly introduce yourself, explain why you take photographs and what you like noticing along the way. Replace this paragraph with your own words.", contact:"Contact", privacy:"Public page: once published, photographs and text will be visible to everyone.",
       footerLine:"Made of moments.", backToJournal:"← Back to journal", readEntry:"Read story", emptyState:"There are no entries in this category yet.", demoTag:"DEMO", demoTemplate:"DEMO TEMPLATE", demoPhotoCaption:"Demo photograph — replace it with your own.",
-      notFoundTitle:"Entry not found — Wild Moments", notFoundLabel:"Page not found", notFoundBody:"The link may be outdated or the entry may have been removed."
+      skipLink:"Skip to content", menuOpen:"Open menu", navAria:"Main navigation", personalNotes:"PERSONAL NOTES", archiveCaption:"MOMENTS ARCHIVE · 01", introSignature:"— PERSONAL JOURNAL", filterAria:"Filter journal entries", adventureListAria:"Adventure stories", lightboxAria:"Photo viewer", closePhoto:"Close photo", prevPhoto:"Previous photo", nextPhoto:"Next photo", backTop:"Back to top", personalJournal:"Personal journal",notFoundTitle:"Entry not found — Wild Moments", notFoundLabel:"Page not found", notFoundBody:"The link may be outdated or the entry may have been removed."
     },
     zh: {
       languageLabel:"语言", navJournal:"日志", navAdventures:"冒险", navPlaces:"地点", navMoments:"瞬间", navAbout:"关于我", archive:"个人档案",
@@ -38,7 +38,7 @@
       placesEyebrow:"个人地图上的坐标", placesTitle:"地点", placesAside:"不是旅游指南。<br />只记录有故事的地方。", momentsEyebrow:"小事也很重要", momentsTitle:"瞬间", momentsText:"几秒钟，一束偶然的光，<br />一个否则会忘记的细节。",
       aboutEyebrow:"简单介绍", aboutTitle:"你好。<br />这里是我在网络上的<br /><em>一方天地。</em>", aboutText:"示例文字。你可以在这里简单介绍自己、拍照的原因，以及旅途中喜欢留意的事物。请用自己的文字替换这段内容。", contact:"联系方式", privacy:"公开页面：发布后，所有人都可以看到照片和文字。",
       footerLine:"由一个个瞬间组成。", backToJournal:"← 返回日志", readEntry:"阅读故事", emptyState:"此类别暂时没有记录。", demoTag:"示例", demoTemplate:"示例模板", demoPhotoCaption:"示例照片 — 请替换为自己的照片。",
-      notFoundTitle:"未找到记录 — Wild Moments", notFoundLabel:"页面未找到", notFoundBody:"链接可能已过期，或记录已被删除。"
+      skipLink:"跳转到正文", menuOpen:"打开菜单", navAria:"主导航", personalNotes:"个人记录", archiveCaption:"瞬间档案 · 01", introSignature:"— 个人日志", filterAria:"筛选日志记录", adventureListAria:"冒险故事", lightboxAria:"照片查看器", closePhoto:"关闭照片", prevPhoto:"上一张照片", nextPhoto:"下一张照片", backTop:"返回顶部", personalJournal:"个人日志",notFoundTitle:"未找到记录 — Wild Moments", notFoundLabel:"页面未找到", notFoundBody:"链接可能已过期，或记录已被删除。"
     },
     es: {
       languageLabel:"Idioma", navJournal:"Diario", navAdventures:"Aventuras", navPlaces:"Lugares", navMoments:"Momentos", navAbout:"Sobre mí", archive:"Archivo personal",
@@ -48,7 +48,7 @@
       placesEyebrow:"Puntos en un mapa personal", placesTitle:"Lugares", placesAside:"No es una guía.<br />Solo lugares con una historia.", momentsEyebrow:"Lo pequeño también importa", momentsTitle:"Momentos", momentsText:"Unos segundos, una luz inesperada,<br />un detalle que de otro modo olvidarías.",
       aboutEyebrow:"Unas palabras", aboutTitle:"Hola.<br />Este es <em>mi espacio</em><br />en internet.", aboutText:"Texto de demostración. Aquí puedes presentarte brevemente, contar por qué haces fotografías y qué te gusta observar durante el camino. Sustituye este párrafo por tus propias palabras.", contact:"Contacto", privacy:"Página pública: una vez publicada, cualquier persona podrá ver las fotos y los textos.",
       footerLine:"Hecho de momentos.", backToJournal:"← Volver al diario", readEntry:"Leer historia", emptyState:"Todavía no hay entradas en esta categoría.", demoTag:"DEMO", demoTemplate:"PLANTILLA DEMO", demoPhotoCaption:"Fotografía de muestra — sustitúyela por una propia.",
-      notFoundTitle:"Entrada no encontrada — Wild Moments", notFoundLabel:"Página no encontrada", notFoundBody:"Puede que el enlace esté desactualizado o que la entrada se haya eliminado."
+      skipLink:"Saltar al contenido", menuOpen:"Abrir menú", navAria:"Navegación principal", personalNotes:"NOTAS PERSONALES", archiveCaption:"ARCHIVO DE MOMENTOS · 01", introSignature:"— DIARIO PERSONAL", filterAria:"Filtrar entradas del diario", adventureListAria:"Historias de aventuras", lightboxAria:"Visor de fotografías", closePhoto:"Cerrar fotografía", prevPhoto:"Fotografía anterior", nextPhoto:"Fotografía siguiente", backTop:"Volver arriba", personalJournal:"Diario personal",notFoundTitle:"Entrada no encontrada — Wild Moments", notFoundLabel:"Página no encontrada", notFoundBody:"Puede que el enlace esté desactualizado o que la entrada se haya eliminado."
     }
   };
   const entryTranslations = {
@@ -83,6 +83,7 @@
     document.querySelectorAll("[data-i18n]").forEach((node) => {
       node.innerHTML = text(node.dataset.i18n, node.innerHTML);
     });
+    document.querySelectorAll("[data-i18n-aria]").forEach((node) => { node.setAttribute("aria-label", text(node.dataset.i18nAria, node.getAttribute("aria-label"))); });
     const selector = document.querySelector("#language-select");
     if (selector) {
       selector.value = current;

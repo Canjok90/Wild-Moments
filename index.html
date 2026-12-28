@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#18251e" />
     <meta name="description" content="Wild Moments — личный журнал о природе, путешествиях и жизни." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Wild Moments — заметки на память" />
-    <meta property="og:description" content="Личный журнал о природе, путешествиях и жизни." />
-    <title>Wild Moments — заметки на память</title>
+    <meta property="og:title" content="Wild Moments — заметки на память" data-i18n-meta="siteTitle" />
+    <meta property="og:description" content="Личный журнал о природе, путешествиях и жизни." data-i18n-meta="metaDescription" />
+    <title data-i18n-title="siteTitle">Wild Moments — заметки на память</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="stylesheet" href="styles.css" />
@@ -24,7 +24,7 @@
         <span>WILD <i>MOMENTS</i></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">Открыть меню</span><span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only" data-i18n="menuOpen">Открыть меню</span><span class="menu-lines" aria-hidden="true"></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria="navAria">
         <a href="#journal" data-i18n="navJournal">Журнал</a>
@@ -33,7 +33,7 @@
         <a href="#moments" data-i18n="navMoments">Моменты</a>
         <a href="#about" data-i18n="navAbout">Обо мне</a>
       </nav>
-      <label class="language-picker"><span class="sr-only" data-i18n="languageLabel">Язык</span><select id="language-select" aria-label="Language"><option value="ru">Русский</option><option value="et">Eesti</option><option value="en">English</option><option value="zh">中文</option><option value="es">Español</option></select></label>
+      <label class="language-picker"><span class="sr-only" data-i18n="languageLabel">Язык</span><select id="language-select" aria-label="Language" data-i18n-aria="languageLabel"><option value="ru">Русский</option><option value="et">Eesti</option><option value="en">English</option><option value="zh">中文</option><option value="es">Español</option></select></label>
       <a class="header-note" href="#journal"><span data-i18n="archive">Личный архив</span> <span aria-hidden="true">↗</span></a>
     </header>
 
@@ -74,7 +74,7 @@
       <section class="feature-section" id="adventures" aria-labelledby="adventures-title">
         <div class="feature-photo-wrap">
           <img class="feature-photo" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=82" alt="Горные вершины на фоне вечернего неба" loading="lazy" />
-          <div class="feature-photo-label">ПРИКЛЮЧЕНИЯ · МАРШРУТЫ · ДАЛЬШЕ</div>
+          <div class="feature-photo-label" data-i18n="featurePhotoLabel">ПРИКЛЮЧЕНИЯ · МАРШРУТЫ · ДАЛЬШЕ</div>
         </div>
         <div class="feature-copy">
           <p class="eyebrow dark-eyebrow" data-i18n="adventuresEyebrow">За пределами привычного</p>

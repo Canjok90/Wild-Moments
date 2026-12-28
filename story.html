@@ -6,16 +6,18 @@
     <meta name="theme-color" content="#18251e" />
     <meta name="description" content="История из личного журнала Wild Moments." />
     <title>История — Wild Moments</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <script src="content.js" defer></script>
+    <script src="locales.js" defer></script>
     <script src="story.js" defer></script>
   </head>
   <body class="story-body">
     <a class="skip-link" href="#main">Перейти к содержимому</a>
     <header class="site-header story-header">
       <a class="wordmark" href="index.html" aria-label="Wild Moments — на главную"><span class="wordmark-mark" aria-hidden="true">W</span><span>WILD <i>MOMENTS</i></span></a>
-      <a class="story-back" href="index.html#journal">← К журналу</a>
+      <label class="language-picker"><span class="sr-only" data-i18n="languageLabel">Язык</span><select id="language-select" aria-label="Language"><option value="ru">Русский</option><option value="et">Eesti</option><option value="en">English</option><option value="zh">中文</option><option value="es">Español</option></select></label>
+      <a class="story-back" href="index.html#journal"><span data-i18n="backToJournal">← К журналу</span></a>
     </header>
     <main id="main" class="story-main">
       <p class="eyebrow dark-eyebrow" id="story-label">Личный журнал · ДЕМО</p>
@@ -23,8 +25,8 @@
       <p class="story-deck" id="story-meta"></p>
       <figure class="story-hero"><img id="story-image" alt="" /><figcaption id="story-caption"></figcaption></figure>
       <article class="story-text" id="story-text"></article>
-      <a class="story-back bottom-back" href="index.html#journal">← Вернуться к журналу</a>
+      <a class="story-back bottom-back" href="index.html#journal"><span data-i18n="backToJournal">← Вернуться к журналу</span></a>
     </main>
-    <footer class="site-footer"><a class="wordmark footer-wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">W</span><span>WILD <i>MOMENTS</i></span></a><p>Собрано из моментов.</p><small>© <span data-year></span> · Личный журнал</small></footer>
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">W</span><span>WILD <i>MOMENTS</i></span></a><p><span data-i18n="footerLine">Собрано из моментов.</span></p><small>© <span data-year></span> · Личный журнал</small></footer>
   </body>
 </html>

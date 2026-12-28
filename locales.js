@@ -53,7 +53,7 @@
   };
   const supported = Object.keys(ui);
   const params = new URLSearchParams(location.search);
-  const current = supported.includes(params.get("lang")) ? params.get("lang") : "ru";
+  let current = supported.includes(params.get("lang")) ? params.get("lang") : "ru";
   const text = (key, fallback) => ui[current][key] || fallback;
   const entry = (item) => ({...item, ...(item.translations?.[current] || {})});
   const apply = () => {
@@ -67,11 +67,16 @@
     const selector = document.querySelector("#language-select");
     if (selector) {
       selector.value = current;
-      selector.addEventListener("change", () => {
+      selector.onchange = () => {
+        const selected = selector.value;
+        if (!supported.includes(selected)) return;
+        current = selected;
         const next = new URL(location.href);
-        next.searchParams.set("lang", selector.value);
-        location.href = next.href;
-      });
+        next.searchParams.set("lang", current);
+        history.replaceState({}, "", next.href);
+        apply();
+        window.dispatchEvent(new Event("wildmoments:localechange"));
+      };
     }
   };
   window.WildMomentsLocale = {get: () => current, text, entry, apply};

@@ -17,7 +17,7 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Перейти к содержимому</a>
     <header class="site-header">
       <a class="wordmark" href="index.html" aria-label="Wild Moments — на главную">
         <span class="wordmark-mark" aria-hidden="true">W</span>
@@ -26,7 +26,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Открыть меню</span><span class="menu-lines" aria-hidden="true"></span>
       </button>
-      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria="navAria">
         <a href="#journal" data-i18n="navJournal">Журнал</a>
         <a href="#adventures" data-i18n="navAdventures">Приключения</a>
         <a href="#places" data-i18n="navPlaces">Места</a>
@@ -47,14 +47,14 @@
           <p class="hero-description"><span data-i18n="heroDescription">Фотографии и истории, которые хочется сохранить.</span></p>
           <a class="round-link" href="#journal"><span data-i18n="exploreJournal">Исследовать журнал</span><span class="round-arrow" aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-caption"><span>ЛИЧНЫЕ ЗАМЕТКИ</span><span>АРХИВ МОМЕНТОВ · 01</span></div>
+        <div class="hero-caption"><span data-i18n="personalNotes">ЛИЧНЫЕ ЗАМЕТКИ</span><span data-i18n="archiveCaption">АРХИВ МОМЕНТОВ · 01</span></div>
         <div class="hero-index" aria-hidden="true">01 <span>/</span> 06</div>
       </section>
 
       <section class="intro section-pad" aria-label="Вступление">
         <p class="eyebrow dark-eyebrow" data-i18n="introEyebrow">Место для своих историй</p>
         <p class="intro-statement" data-i18n="introText">Не коллекция достижений.<br />Просто <em>взгляд на мир</em> — один кадр и одна история за раз.</p>
-        <span class="intro-signature">WILD MOMENTS <span>— ЛИЧНЫЙ ЖУРНАЛ</span></span>
+        <span class="intro-signature">WILD MOMENTS <span data-i18n="introSignature">— ЛИЧНЫЙ ЖУРНАЛ</span></span>
       </section>
 
       <section class="journal-section section-pad" id="journal" aria-labelledby="journal-title">
@@ -62,7 +62,7 @@
           <div><p class="eyebrow dark-eyebrow" data-i18n="journalEyebrow">Заметки, впечатления, кадры</p><h2 id="journal-title"><span data-i18n="journalTitle">Журнал</span><span class="heading-period">.</span></h2></div>
           <p class="section-aside" data-i18n="journalAside">Хронология историй<br />и прожитых мгновений</p>
         </div>
-        <div class="filter-row" role="group" aria-label="Фильтр записей журнала">
+        <div class="filter-row" role="group" aria-label="Фильтр записей журнала" data-i18n-aria="filterAria">
           <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true"><span data-i18n="filterAll">Все записи</span></button>
           <button class="filter-button" type="button" data-filter="nature" aria-pressed="false"><span data-i18n="filterNature">Природа</span></button>
           <button class="filter-button" type="button" data-filter="travel" aria-pressed="false"><span data-i18n="filterTravel">Путешествия</span></button>
@@ -83,7 +83,7 @@
           <a class="text-link" href="#adventure-list"><span data-i18n="seeStories">Смотреть истории</span> <span aria-hidden="true">↗</span></a>
         </div>
       </section>
-      <section class="collection-list section-pad" id="adventure-list" aria-label="Истории о приключениях">
+      <section class="collection-list section-pad" id="adventure-list" aria-label="Истории о приключениях" data-i18n-aria="adventureListAria">
         <div class="entry-grid compact-grid" data-entry-list="adventures"></div>
       </section>
 
@@ -118,15 +118,15 @@
     <footer class="site-footer">
       <a class="wordmark footer-wordmark" href="#main"><span class="wordmark-mark" aria-hidden="true">W</span><span>WILD <i>MOMENTS</i></span></a>
       <p><span data-i18n="footerLine">Собрано из моментов.</span></p>
-      <a class="back-top" href="#main">Наверх ↑</a>
-      <small>© <span data-year></span> · Личный журнал</small>
+      <a class="back-top" href="#main"><span data-i18n="backTop">Наверх</span> ↑</a>
+      <small>© <span data-year></span> · <span data-i18n="personalJournal">Личный журнал</span></small>
     </footer>
 
-    <dialog class="lightbox" aria-label="Просмотр фотографии">
-      <button class="lightbox-close" type="button" aria-label="Закрыть фотографию">×</button>
-      <button class="lightbox-prev" type="button" aria-label="Предыдущая фотография">←</button>
+    <dialog class="lightbox" aria-label="Просмотр фотографии" data-i18n-aria="lightboxAria">
+      <button class="lightbox-close" type="button" aria-label="Закрыть фотографию" data-i18n-aria="closePhoto">×</button>
+      <button class="lightbox-prev" type="button" aria-label="Предыдущая фотография" data-i18n-aria="prevPhoto">←</button>
       <figure><img alt="" /><figcaption></figcaption></figure>
-      <button class="lightbox-next" type="button" aria-label="Следующая фотография">→</button>
+      <button class="lightbox-next" type="button" aria-label="Следующая фотография" data-i18n-aria="nextPhoto">→</button>
     </dialog>
   </body>
 </html>

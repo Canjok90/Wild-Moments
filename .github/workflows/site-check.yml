@@ -25,4 +25,3 @@ jobs:
           done
       - name: Validate content and translations
         run: node scripts/check-content.mjs
-          done

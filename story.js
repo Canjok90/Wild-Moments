@@ -39,16 +39,18 @@
 
     document.title = `${entry.title} — Wild Moments`;
     document.querySelector("#story-title").textContent = entry.title;
-    document.querySelector("#story-label").textContent = `${entry.label} · ${locale.text("demoTemplate", "ДЕМО-ШАБЛОН")}`;
+    const isDemo = entry.isDemo === true || entry.id.startsWith("demo-");
+    document.querySelector("#story-label").textContent = isDemo ? `${entry.label} · ${locale.text("demoTemplate", "ДЕМО-ШАБЛОН")}` : entry.label;
     document.querySelector("#story-meta").textContent = `${entry.date}  ·  ${entry.location}`;
 
     image.hidden = false;
+    image.classList.toggle("shanghai-image", entry.id === "shanghai-2026");
     image.src = entry.image;
     image.alt = entry.alt;
     image.onerror = () => { image.src = "landscape-placeholder.svg"; };
 
-    caption.hidden = false;
-    caption.textContent = locale.text("demoPhotoCaption", "Демонстрационная фотография — замените своей.");
+    caption.hidden = !isDemo;
+    caption.textContent = isDemo ? locale.text("demoPhotoCaption", "Демонстрационная фотография — замените своей.") : "";
 
     entry.body.split("\n\n").forEach((paragraph) => {
       const node = document.createElement("p");

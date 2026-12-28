@@ -71,11 +71,15 @@
         const selected = selector.value;
         if (!supported.includes(selected)) return;
         current = selected;
-        const next = new URL(location.href);
-        next.searchParams.set("lang", current);
-        history.replaceState({}, "", next.href);
         apply();
         window.dispatchEvent(new Event("wildmoments:localechange"));
+        try {
+          const next = new URL(location.href);
+          next.searchParams.set("lang", current);
+          history.replaceState({}, "", next.href);
+        } catch (error) {
+          // Language switching must still work if the browser blocks history updates.
+        }
       };
     }
   };

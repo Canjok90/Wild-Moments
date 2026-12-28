@@ -2,6 +2,11 @@
   const entries = Array.isArray(window.WILD_MOMENTS) ? window.WILD_MOMENTS : [];
   const locale = window.WildMomentsLocale || { get: () => "ru", text: (key, fallback) => fallback, entry: (item) => item, apply: () => {} };
   locale.apply();
+  document.querySelectorAll('a[href^="index.html"]').forEach((link) => {
+    const target = new URL(link.getAttribute("href"), location.href);
+    target.searchParams.set("lang", locale.get());
+    link.href = target.pathname.split("/").pop() + target.search + target.hash;
+  });
   const imageFallback = "landscape-placeholder.svg";
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
@@ -10,7 +15,7 @@
 
   const cardMarkup = (rawEntry, extraClass = "") => { const entry = locale.entry(rawEntry); return `
     <article class="entry-card ${extraClass}">
-      <a class="entry-image image-trigger" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}" data-image="${escapeHtml(entry.image)}" data-alt="${escapeHtml(entry.alt)}" data-caption="${escapeHtml(entry.title)}" aria-label="Открыть фотографию: ${escapeHtml(entry.title)}">
+      <a class="entry-image image-trigger" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}" data-image="${escapeHtml(entry.image)}" data-alt="${escapeHtml(entry.alt)}" data-caption="${escapeHtml(entry.title)}" aria-label="${escapeHtml(locale.text("openPhoto", "Открыть фотографию"))}: ${escapeHtml(entry.title)}">
         <img src="${escapeHtml(entry.image)}" alt="${escapeHtml(entry.alt)}" loading="lazy" />
         <span class="image-open" aria-hidden="true">↗</span>
         <span class="demo-tag">${escapeHtml(locale.text("demoTag", "ДЕМО"))}</span>

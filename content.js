@@ -167,5 +167,56 @@ window.WILD_MOMENTS = [
         "alt": "Vista tranquila de la naturaleza — fotografía de muestra"
       }
     }
+  },
+  {
+    "id": "shanghai-2026",
+    "title": "Шанхай",
+    "date": "Дата будет добавлена позже",
+    "location": "Шанхай, Китай",
+    "category": "travel",
+    "label": "Путешествие",
+    "collections": ["journal", "adventures", "places"],
+    "image": "IMG_4716.jpeg",
+    "alt": "Селфи на фоне небоскрёбов района Луцзяцзуй в Шанхае",
+    "excerpt": "Личная история появится позже.",
+    "body": "Текст этой истории будет добавлен позже.",
+    "translations": {
+      "et": {
+        "title": "Shanghai",
+        "date": "Kuupäev lisatakse hiljem",
+        "location": "Shanghai, Hiina",
+        "label": "Reisimine",
+        "excerpt": "Isiklik lugu lisatakse hiljem.",
+        "body": "Selle loo tekst lisatakse hiljem.",
+        "alt": "Selfi Shanghai Lujiazui linnaosa pilvelõhkujate taustal"
+      },
+      "en": {
+        "title": "Shanghai",
+        "date": "Date to be added",
+        "location": "Shanghai, China",
+        "label": "Travel",
+        "excerpt": "Personal story coming later.",
+        "body": "The text of this story will be added later.",
+        "alt": "A selfie with the skyscrapers of Shanghai's Lujiazui district in the background"
+      },
+      "zh": {
+        "title": "上海",
+        "date": "日期稍后补充",
+        "location": "中国上海",
+        "label": "旅行",
+        "excerpt": "个人故事稍后添加。",
+        "body": "这篇故事的正文稍后添加。",
+        "alt": "以上海陆家嘴摩天大楼为背景的自拍"
+      },
+      "es": {
+        "title": "Shanghái",
+        "date": "Fecha por añadir",
+        "location": "Shanghái, China",
+        "label": "Viaje",
+        "excerpt": "La historia personal se añadirá más adelante.",
+        "body": "El texto de esta historia se añadirá más adelante.",
+        "alt": "Una selfi con los rascacielos del distrito de Lujiazui de Shanghái al fondo"
+      }
+    }
   }
 ];

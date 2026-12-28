@@ -267,3 +267,8 @@ button { font: inherit; }
 .photo-credits { grid-column: 1 / -1; margin: 0; color: #78847b; font-size: 8px; line-height: 1.6; letter-spacing: .02em; }
 .photo-credits a { text-decoration: underline; text-underline-offset: 2px; }
 .photo-credits a:hover { color: var(--forest); }
+
+
+/* Shanghai story: keep the skyline in focus and crop out the close foreground selfie. */
+.story-hero img.shanghai-image { max-height: 480px; aspect-ratio: 2.2 / 1; object-position: center top; }
+@media (max-width: 680px) { .story-hero img.shanghai-image { max-height: 340px; aspect-ratio: 1.55 / 1; object-position: center top; } }

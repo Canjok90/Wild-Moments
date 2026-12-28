@@ -13,12 +13,12 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[char]);
 
-  const cardMarkup = (rawEntry, extraClass = "") => { const entry = locale.entry(rawEntry); return `
+  const cardMarkup = (rawEntry, extraClass = "") => { const entry = locale.entry(rawEntry); const isDemo = rawEntry.isDemo === true || rawEntry.id.startsWith("demo-"); return `
     <article class="entry-card ${extraClass}">
       <a class="entry-image image-trigger" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}" data-image="${escapeHtml(entry.image)}" data-alt="${escapeHtml(entry.alt)}" data-caption="${escapeHtml(entry.title)}" aria-label="${escapeHtml(locale.text("openPhoto", "Открыть фотографию"))}: ${escapeHtml(entry.title)}">
         <img src="${escapeHtml(entry.image)}" alt="${escapeHtml(entry.alt)}" loading="lazy" />
         <span class="image-open" aria-hidden="true">↗</span>
-        <span class="demo-tag">${escapeHtml(locale.text("demoTag", "ДЕМО"))}</span>
+        ${isDemo ? `<span class="demo-tag">${escapeHtml(locale.text("demoTag", "ДЕМО"))}</span>` : ""}
       </a>
       <div class="entry-meta"><span>${escapeHtml(entry.label)}</span><span>${escapeHtml(entry.date)}</span></div>
       <h3><a href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}">${escapeHtml(entry.title)}</a></h3>

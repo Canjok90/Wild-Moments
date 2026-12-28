@@ -1,24 +1,31 @@
 (() => {
   const entries = Array.isArray(window.WILD_MOMENTS) ? window.WILD_MOMENTS : [];
-  const imageFallback = "assets/landscape-placeholder.svg";
+  const locale = window.WildMomentsLocale || { get: () => "ru", text: (key, fallback) => fallback, entry: (item) => item, apply: () => {} };
+  locale.apply();
+  document.querySelectorAll('a[href^="index.html"]').forEach((link) => {
+    const target = new URL(link.getAttribute("href"), location.href);
+    target.searchParams.set("lang", locale.get());
+    link.href = target.pathname.split("/").pop() + target.search + target.hash;
+  });
+  const imageFallback = "landscape-placeholder.svg";
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[char]);
 
-  const cardMarkup = (entry, extraClass = "") => `
+  const cardMarkup = (rawEntry, extraClass = "") => { const entry = locale.entry(rawEntry); return `
     <article class="entry-card ${extraClass}">
-      <a class="entry-image image-trigger" href="story.html?entry=${encodeURIComponent(entry.id)}" data-image="${escapeHtml(entry.image)}" data-alt="${escapeHtml(entry.alt)}" data-caption="${escapeHtml(entry.title)}" aria-label="Открыть фотографию: ${escapeHtml(entry.title)}">
+      <a class="entry-image image-trigger" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}" data-image="${escapeHtml(entry.image)}" data-alt="${escapeHtml(entry.alt)}" data-caption="${escapeHtml(entry.title)}" aria-label="${escapeHtml(locale.text("openPhoto", "Открыть фотографию"))}: ${escapeHtml(entry.title)}">
         <img src="${escapeHtml(entry.image)}" alt="${escapeHtml(entry.alt)}" loading="lazy" />
         <span class="image-open" aria-hidden="true">↗</span>
-        <span class="demo-tag">ДЕМО</span>
+        <span class="demo-tag">${escapeHtml(locale.text("demoTag", "ДЕМО"))}</span>
       </a>
       <div class="entry-meta"><span>${escapeHtml(entry.label)}</span><span>${escapeHtml(entry.date)}</span></div>
-      <h3><a href="story.html?entry=${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></h3>
+      <h3><a href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}">${escapeHtml(entry.title)}</a></h3>
       <p class="entry-location">⌖ ${escapeHtml(entry.location)}</p>
       <p class="entry-excerpt">${escapeHtml(entry.excerpt)}</p>
-      <a class="entry-more" href="story.html?entry=${encodeURIComponent(entry.id)}">Читать запись <span aria-hidden="true">↗</span></a>
-    </article>`;
+      <a class="entry-more" href="story.html?entry=${encodeURIComponent(entry.id)}&lang=${locale.get()}">${escapeHtml(locale.text("readEntry", "Читать запись"))} <span aria-hidden="true">↗</span></a>
+    </article>`; };
 
   function renderCollection(name, filter = "all") {
     const target = document.querySelector(`[data-entry-list="${name}"]`);
@@ -26,7 +33,7 @@
     const matching = entries.filter((entry) => entry.collections.includes(name) && (filter === "all" || entry.category === filter));
     target.innerHTML = matching.length
       ? matching.map((entry) => cardMarkup(entry, name === "moments" ? "moment-card" : "")).join("")
-      : '<p class="empty-state">Пока нет записей в этой категории.</p>';
+      : `<p class="empty-state">${escapeHtml(locale.text("emptyState", "Пока нет записей в этой категории."))}</p>`;
   }
 
   document.querySelectorAll("[data-entry-list]").forEach((list) => renderCollection(list.dataset.entryList));
